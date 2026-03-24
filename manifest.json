@@ -1,0 +1,13 @@
+{
+  "name": "Celestial Signal Analyzer PRO",
+  "short_name": "CSA Pro",
+  "description": "Professional R&D signal analyzer with dual-channel FFT, octave bands, and data export.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#05080f",
+  "theme_color": "#00f2ff",
+  "icons": [
+    { "src": "https://via.placeholder.com/192x192/05080f/00f2ff?text=🔭", "sizes": "192x192", "type": "image/png" },
+    { "src": "https://via.placeholder.com/512x512/05080f/00f2ff?text=🔭", "sizes": "512x512", "type": "image/png" }
+  ]
+}
