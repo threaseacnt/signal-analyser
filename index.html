@@ -315,7 +315,7 @@ function useAnalyzerPro({fftSize,winType,smoothing,avgMode,avgFrames,freqZoom,oc
       if(ph&&ph[i]>0){ctx.fillStyle=isOverlay?"rgba(255,200,0,.7)":"rgba(255,80,0,.9)";ctx.fillRect((i-binMin)*barW,H-Math.min(ph[i]*10.0,1)*H,barW,2)}
     }
     const pf=Math.round(maxIdx*(sr_/2/n));
-    if(pf>60&&maxVal>.02&&!isOverlay){setPeak(pf);setSessMax(p=>pf>p?pf:p)}
+    if(pf>60&&maxVal>.002&&!isOverlay){setPeak(pf);setSessMax(p=>pf>p?pf:p)}
     if(!isOverlay){
       // metrics
       let sumW=0,sumM=0,sum2=0,sumE=0;
